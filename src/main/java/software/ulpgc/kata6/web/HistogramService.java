@@ -1,9 +1,9 @@
-package software.ulpgc.kata5.web;
+package software.ulpgc.kata6.web;
 
-import software.ulpgc.kata5.architecture.chores.HistogramBuilder;
-import software.ulpgc.kata5.architecture.io.Store;
-import software.ulpgc.kata5.architecture.model.Movie;
-import software.ulpgc.kata5.architecture.viewmodel.Histogram;
+import software.ulpgc.kata6.architecture.chores.HistogramBuilder;
+import software.ulpgc.kata6.architecture.io.Store;
+import software.ulpgc.kata6.architecture.model.Movie;
+import software.ulpgc.kata6.architecture.viewmodel.Histogram;
 
 public class HistogramService {
 

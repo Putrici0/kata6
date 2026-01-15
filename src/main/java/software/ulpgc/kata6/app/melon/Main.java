@@ -1,6 +1,6 @@
-package software.ulpgc.kata5.app.melon;
+package software.ulpgc.kata6.app.melon;
 
-import software.ulpgc.kata5.app.*;
+import software.ulpgc.kata6.app.*;
 
 import java.sql.SQLException;
 

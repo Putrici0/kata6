@@ -1,12 +1,12 @@
-package software.ulpgc.kata5.app.orange;
+package software.ulpgc.kata6.app.orange;
 
 import io.javalin.Javalin;
-import software.ulpgc.kata5.app.MovieDeserializer;
-import software.ulpgc.kata5.app.RemoteStore;
-import software.ulpgc.kata5.architecture.io.Store;
-import software.ulpgc.kata5.web.HistogramAdapter;
-import software.ulpgc.kata5.web.HistogramController;
-import software.ulpgc.kata5.web.HistogramService;
+import software.ulpgc.kata6.app.MovieDeserializer;
+import software.ulpgc.kata6.app.RemoteStore;
+import software.ulpgc.kata6.architecture.io.Store;
+import software.ulpgc.kata6.web.HistogramAdapter;
+import software.ulpgc.kata6.web.HistogramController;
+import software.ulpgc.kata6.web.HistogramService;
 
 public class Main {
 

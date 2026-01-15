@@ -1,4 +1,4 @@
-package software.ulpgc.kata5.web;
+package software.ulpgc.kata6.web;
 
 import java.util.Map;
 

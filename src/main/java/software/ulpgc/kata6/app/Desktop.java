@@ -1,14 +1,14 @@
-package software.ulpgc.kata5.app;
+package software.ulpgc.kata6.app;
 
 import org.jfree.chart.ChartFactory;
 import org.jfree.chart.ChartPanel;
 import org.jfree.chart.JFreeChart;
 import org.jfree.data.xy.XYSeries;
 import org.jfree.data.xy.XYSeriesCollection;
-import software.ulpgc.kata5.architecture.chores.HistogramBuilder;
-import software.ulpgc.kata5.architecture.io.Store;
-import software.ulpgc.kata5.architecture.model.Movie;
-import software.ulpgc.kata5.architecture.viewmodel.Histogram;
+import software.ulpgc.kata6.architecture.chores.HistogramBuilder;
+import software.ulpgc.kata6.architecture.io.Store;
+import software.ulpgc.kata6.architecture.model.Movie;
+import software.ulpgc.kata6.architecture.viewmodel.Histogram;
 
 import javax.swing.*;
 import java.awt.*;

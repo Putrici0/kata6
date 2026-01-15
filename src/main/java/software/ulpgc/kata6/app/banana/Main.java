@@ -1,8 +1,8 @@
-package software.ulpgc.kata5.app.banana;
+package software.ulpgc.kata6.app.banana;
 
-import software.ulpgc.kata5.app.*;
-import software.ulpgc.kata5.architecture.io.Store;
-import software.ulpgc.kata5.architecture.model.Movie;
+import software.ulpgc.kata6.app.*;
+import software.ulpgc.kata6.architecture.io.Store;
+import software.ulpgc.kata6.architecture.model.Movie;
 
 import java.io.File;
 import java.sql.Connection;

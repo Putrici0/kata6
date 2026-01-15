@@ -1,7 +1,7 @@
-package software.ulpgc.kata5.web;
+package software.ulpgc.kata6.web;
 
 import io.javalin.http.Context;
-import software.ulpgc.kata5.architecture.viewmodel.Histogram;
+import software.ulpgc.kata6.architecture.viewmodel.Histogram;
 
 public class HistogramController {
 
